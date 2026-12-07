@@ -12,7 +12,8 @@ return {
 				"javascript",
 				"typescript",
 				"tsx",
-				"sonarlint-language-server",
+				"svelte",
+				-- "sonarlint-language-server",
 			}
 			local treesitter = require("nvim-treesitter")
 			treesitter.setup()
