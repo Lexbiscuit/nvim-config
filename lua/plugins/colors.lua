@@ -1,10 +1,11 @@
 return {
 	{
-		"tssm/fairyfloss.vim",
-		lazy = false,
+		"catppuccin/nvim",
+		name = "catppuccin",
 		priority = 1000,
+		lazy = false,
 		config = function()
-			vim.cmd.colorscheme("fairyfloss")
+			vim.cmd.colorscheme("catppuccin-mocha")
 		end,
 	},
 	{

@@ -1,16 +1,4 @@
 return {
-	-- git plugin
-	{ "tpope/vim-fugitive" },
-	{
-		"sindrets/diffview.nvim",
-	},
-	-- highlight colors
-	{
-		"brenoprata10/nvim-highlight-colors",
-		config = function()
-			require("nvim-highlight-colors").setup({})
-		end,
-	},
 	{
 		"b0o/incline.nvim",
 		config = function()
@@ -72,8 +60,5 @@ return {
 		end,
 		-- Optional: Lazy load Incline
 		event = "VeryLazy",
-	},
-	{
-		"nvim-treesitter/nvim-treesitter-context",
 	},
 }
